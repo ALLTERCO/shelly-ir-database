@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T10:37:47Z",
+  "generated": "2026-12-08T13:28:10Z",
   "updated": "2026-11-06T15:02:37+02:00",
   "files": 80,
   "codes": 3028,
@@ -2335,6 +2335,7 @@
       "Clocks/Xflyee/Xflyee_Wallclock_All_Models.ir": 15,
       "Computers/Apple/Apple_Remote_Gen1.ir": 6,
       "Computers/Apple/Apple_Remote_Gen2.ir": 7,
+      "Computers/HP/HP_Pavilion_dv6-1245dx.ir": 23,
       "Consoles/Microsoft/XBOX360_Media.ir": 27,
       "Consoles/Microsoft/XBox_DVD_Media_Playback_Kit.ir": 27,
       "Consoles/Microsoft/Xb1_8BitDo_Media_remote_short.ir": 25,
