@@ -1,0 +1,76 @@
+Filetype: IR signals file
+Version: 1
+#
+# Shelly irdevice: {"name":"FeinTech"}
+# FeinTech AX341, tested on FeinTech AX341
+#
+# Shelly ircode: {"name":"Power"}
+name: Power
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 04 FB 00 00
+#
+# Shelly ircode: {"name":"Auto"}
+name: Auto
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 00 FF 00 00
+#
+# Shelly ircode: {"name":"eARC"}
+name: eARC
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 43 BC 00 00
+#
+# Shelly ircode: {"name":"In1"}
+name: In1
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 17 E8 00 00
+#
+# Shelly ircode: {"name":"In2"}
+name: In2
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 1A E5 00 00
+#
+# Shelly ircode: {"name":"In3"}
+name: In3
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 59 A6 00 00
+#
+# Shelly ircode: {"name":"In4"}
+name: In4
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 1B E4 00 00
+#
+# Shelly ircode: {"name":"Return"}
+name: Return
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 9060 2190 620 96160 9050 2200 620
+#
+# Shelly ircode: {"name":"Left"}
+name: Left
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 16 E9 00 00
+#
+# Shelly ircode: {"name":"Right"}
+name: Right
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 0F F0 00 00
+#
