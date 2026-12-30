@@ -6,7 +6,7 @@ Version: 1
 # Outdoor unit: Saunier Duval 31-060 M2WO
 # Captured from the original remote with a Shelly IR device.
 # 15 captures had lost the start of the frame and were rebuilt from the
-# protocol; they are marked "Rebuilt" below and not tested on the unit.
+# protocol; they are marked "Rebuilt" below. All codes tested on the unit.
 #
 # Shelly ircode: {"name":"cool_auto_18","function":"cool_auto_18"}
 name: cool_auto_18
